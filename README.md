@@ -7,8 +7,8 @@ Static website served by GitHub Pages. To preview it locally, run
 
 | Library | Version | Upstream |
 | --- | --- | --- |
-| Bootstrap | 5.3.8 | https://getbootstrap.com/docs/5.3/ |
-| Swiper | 14.3.0 | https://swiperjs.com/ |
+| Bootstrap | 5.3.9 | https://getbootstrap.com/docs/5.3/ |
+| Swiper | 14.5.0 | https://swiperjs.com/ |
 
 The compiled CSS, JavaScript bundles and available source maps are vendored in
 `static/` from the published npm packages. Bootstrap's JavaScript bundle includes
